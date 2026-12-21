@@ -1,0 +1,55 @@
+{
+  "jogos": [
+    {"repo": "tabuleiro", "nome": "Tabuleiro", "texto": "Xadrez, damas, Go, gamão, dominó e dez jogos tradicionais africanos. Dá para enfrentar o computador, dividir o aparelho ou jogar online, com ranking e lições para quem está começando.", "feito": "Phaser, TypeScript e Firebase"},
+    {"repo": "sumo", "nome": "Sumo Kiai", "texto": "Luta de sumô em pixel art, no espírito dos fliperamas. Vença cinco lutas até o yokozuna, desafie alguém no mesmo teclado ou treine no dojo. Toda a arte e o som são gerados por código.", "feito": "Phaser e JavaScript"},
+    {"repo": "sudoku", "nome": "Sudoku", "texto": "Cinco níveis, sempre com solução única. A dificuldade vem das técnicas lógicas que cada fase exige. Em seis idiomas.", "feito": "Phaser e TypeScript"},
+    {"repo": "lexico", "nome": "Léxico", "texto": "Uma palavra de seis letras por dia, seis tentativas e visual de palavra cruzada. Inspirado no term.ooo.", "feito": "Phaser e TypeScript"},
+    {"repo": "quebra-cabeca", "nome": "Quebra-Cabeça", "texto": "Monte obras famosas ou uma foto sua, de 9 até 1000 peças, com baldes para separar as peças por cor ou borda.", "feito": "JavaScript"},
+    {"repo": "truco-de-turing", "nome": "Truco de Turing", "selo": "UnB", "texto": "Monte uma rede neural carta por carta, aplique overfit no adversário e, com a mão boa, grite truco. Um card game para aprender deep learning.", "feito": "Phaser, JavaScript e Firebase", "credito": "Com Peng Yaohao, Diego Casagrande, Suzy Arcanjo e Vinícius Chiconato"},
+    {"repo": "neuro-fork", "nome": "NeuroBot", "selo": "UnB", "texto": "Desenhe o cérebro de um robô, treine a rede e veja como ele se sai, do brinquedo de encaixar até o Teste de Turing. Reescrita em Phaser do jogo original.", "feito": "Phaser, TypeScript e Firebase", "credito": "Jogo idealizado e criado por Alexsander D. Cruz"}
+  ],
+  "ufpr": [
+    {"repo": "compilador", "nome": "CompilaDOS", "antes": "2011, em Flex e Bison", "texto": "Escreva em C, Python, Java, Pascal ou numa linguagem inventada e acompanhe cada etapa da compilação até o assembly. Nasceu do trabalho de Construção de Compiladores.", "feito": "JavaScript", "credito": "Original com Rafael Rotelok"},
+    {"repo": "grafos", "nome": "Grafos: aprenda vendo", "antes": "2009, em C", "texto": "Busca em largura, Dijkstra e árvore geradora mínima, animados passo a passo. Nasceu do trabalho de Algoritmos e Teoria dos Grafos.", "feito": "TypeScript", "credito": "Original com Ricardo Veiga da Fonseca e Rafael Rotelok"},
+    {"repo": "arvores", "nome": "Árvores: aprenda vendo", "antes": "2008, em C", "texto": "Árvore de busca, AVL, heap, trie e tabela hash em movimento. Nasceu de um índice de palavras feito para Algoritmos e Estruturas de Dados III.", "feito": "TypeScript", "credito": "Original com Ricardo Veiga da Fonseca e Rafael Rotelok"},
+    {"repo": "Redes", "nome": "Simulador de Redes", "antes": "Trabalho de Redes I, em C", "texto": "Dois computadores conversam por TCP, UDP ou um protocolo criado por você, e cada pacote aparece descendo e subindo as camadas.", "feito": "TypeScript", "credito": "Com Rafael Rotelok; trabalho original de Fabricio Pombo Koch"},
+    {"repo": "MICO-16bits", "nome": "MICO16", "antes": "Projeto em Verilog", "texto": "A unidade lógica e aritmética de 16 bits do processador MICO16, com chaves, LEDs e displays para mexer bit a bit.", "feito": "TypeScript", "credito": "Com Rafael Rotelok"},
+    {"repo": "urnaEletronica2", "nome": "Urna Eletrônica 2", "antes": "Projeto em PHP", "texto": "Uma eleição inteira simulada: urna, terminal do mesário, painel administrativo e apuração, tudo rodando no navegador.", "feito": "React, TypeScript e SQLite"}
+  ],
+  "ufprCodigo": [
+    {"repo": "Coavalieitor", "nome": "Coavalieitor", "texto": "Trabalho de conclusão de curso em Análise e Desenvolvimento de Sistemas, 2016: automatiza a avaliação entre colegas. Com Alberto S. Kato Jr. e Ivonete R.", "feito": "Java"},
+    {"repo": "processador-MIPS-vhdl", "nome": "Processador MIPS", "texto": "MIPS reduzido de 32 bits, com as instruções LRW, PUSH e POP acrescentadas. Com Rafael Rotelok.", "feito": "VHDL"},
+    {"repo": "MICO-16bits-ULA", "nome": "ULA do MICO16", "texto": "O projeto original que deu origem ao simulador. Com Rafael Rotelok.", "feito": "Verilog"},
+    {"repo": "urnaEletronica", "nome": "Urna Eletrônica", "texto": "A primeira versão do simulador de votação.", "feito": "PHP"},
+    {"repo": "CRM-Livre", "nome": "CRM Livre", "texto": "Modelo de ferramenta livre de relacionamento com clientes.", "feito": "Java"},
+    {"repo": "estoqueitor", "nome": "Estoqueitor", "texto": "Controle de estoque e vendas para o terminal. Com Rafael Rotelok.", "feito": "C"}
+  ],
+  "unb": [
+    {"repo": "fork-hack-condorcet", "nome": "Paradoxo de Condorcet", "texto": "Três vizinhos votam, a maioria anda em círculos e quem monta a pauta decide o resultado. Um ensaio interativo sobre teoria da escolha social.", "feito": "JavaScript"}
+  ],
+  "unbCodigo": [
+    {"repo": "fpo-funcionario-do-mes", "nome": "Funcionário do mês", "texto": "Quem promover a diretor, e em qual departamento? Resolvido com programação linear inteira binária, para Fundamentos em Pesquisa Operacional.", "feito": "Python"},
+    {"repo": "unb-reverso", "nome": "unb-reverso", "texto": "Proxy reverso para rodar uma aplicação local com o endereço do servidor, sem erros de CORS.", "feito": "Node.js"}
+  ],
+  "pessoais": [
+    {"repo": "claude", "nome": "IDE Escola de IA", "texto": "Uma IDE inspirada no Claude Code que mostra por dentro como um assistente de programação funciona, em 17 aulas.", "feito": "JavaScript"},
+    {"repo": "vscode-sdd", "nome": "VS Code SDD", "texto": "Um VS Code simulado no navegador para praticar Spec-Driven Development com um assistente que roda em infraestrutura própria.", "feito": "TypeScript"},
+    {"repo": "llm", "nome": "LLM na Prática", "texto": "Tokens, temperatura, contexto e quantização explicados com simuladores para mexer.", "feito": "TypeScript"},
+    {"repo": "rag", "nome": "RAG na Prática", "texto": "Da divisão dos documentos à resposta com fonte: cada etapa de um RAG, com um laboratório de ponta a ponta.", "feito": "TypeScript"},
+    {"repo": "playwright", "nome": "PlayLab", "texto": "Curso de testes automatizados com Playwright, em 21 aulas, com simulador e projeto final.", "feito": "JavaScript"},
+    {"repo": "gatinhos", "nome": "Gatinhos Animados", "texto": "102 animações de gatos para copiar e usar, do galope fotografado por Muybridge ao gato que segue o mouse.", "feito": "Angular"},
+    {"repo": "caezinhos", "nome": "Cãezinhos Animados", "texto": "101 animações de cachorro em pixel art, com o vira-lata caramelo no papel principal.", "feito": "Angular"},
+    {"repo": "agenda-pokemon", "nome": "Agenda Pokémon", "texto": "Registre suas capturas entre 809 Pokémon numa agenda com cara de portátil dos anos 90.", "feito": "JavaScript"},
+    {"repo": "jspaint", "nome": "Paint", "texto": "Uma versão moderna do MS Paint, em português. Fork do JS Paint, de Isaiah Odhner.", "feito": "JavaScript"}
+  ],
+  "pessoaisCodigo": [
+    {"repo": "mosaico", "nome": "Mosaico", "texto": "Insere, move e remove imagens de um mosaico.", "feito": "C"},
+    {"repo": "Exercicios-Linguagem-C", "nome": "Exercícios em C", "texto": "Pequenos algoritmos com vetores, strings e séries.", "feito": "C"},
+    {"repo": "bff-frontend", "nome": "bff-frontend", "texto": "Tela de funcionários para testar o padrão backend for frontend.", "feito": "Angular"},
+    {"repo": "pythonFlaskeAPI", "nome": "pythonFlaskeAPI", "texto": "A API que alimenta o bff-frontend. Com Phillipy Ferreira.", "feito": "Python"},
+    {"repo": "reusable-confirmation-dialog-angular-material-tdelxu", "nome": "Diálogo de confirmação", "texto": "Componente reutilizável com Angular Material.", "feito": "Angular"},
+    {"repo": "ng8HelloWorld", "nome": "ng8HelloWorld", "texto": "Primeiros passos com Angular 8.", "feito": "Angular"}
+  ],
+  "forks": ["MeMo", "gerente-de-projetos-do-futuro1", "bsbdevfesttalk", "ng13-sample", "nebular-custom-theme", "json-server", "pokemon.json", "iframe-resizer", "pencil", "gitbook", "nocode", "Bug", "github-slideshow", "github-slideshow-1"],
+  "vazios": ["cobrinha", "dora-adventure", "porquinho", "CasaDePapel", "grc-livre", "treinamento-python", "vue-hello"]
+}
