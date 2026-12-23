@@ -1,4 +1,4 @@
-# Portfólio de Welyngton Dal Prá
+# Portfólio de Welyngton Jose Vinicius Dal Pra
 
 Jogos, trabalhos da UFPR e da UnB e projetos pessoais publicados no GitHub.
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 100 100">
+  <ellipse cx="53" cy="60" rx="40" ry="38" fill="#000" opacity=".28"/>
+  <circle cx="50" cy="54" r="41" fill="#a87a3d"/>
+  <circle cx="50" cy="48" r="41" fill="#7d5626"/>
+  <circle cx="50" cy="48" r="39" fill="#f7e3b5"/>
+  <circle cx="50" cy="48" r="31" fill="none" stroke="#c62f22" stroke-width="3.5"/>
+  <path d="M20 40 A31 31 0 0 1 44 17" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <text x="50" y="49" text-anchor="middle" dominant-baseline="central" font-size="38" font-weight="700" fill="#c62f22" font-family="'Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',serif">&#24101;</text></svg>
