@@ -23,8 +23,26 @@ const linha = (p) => `
 
 const nome = (repo) => `<li><a href="${codigo(repo)}">${seguro(repo)}</a></li>`;
 
+const grupoDeJogos = (g) => `
+      <div class="grupo" id="${g.id}" style="--colunas:${g.jogos.length}">
+        <h3 class="sub">${seguro(g.nome)}</h3>
+        <ul class="grade">${g.jogos.map(cartao('Jogar')).join('')}
+        </ul>
+      </div>`;
+
+const grupoDoTabuleiro = (g) => `
+        <div id="${g.id}">
+          <h4>${seguro(g.nome)}</h4>
+          <ul class="pecas">${g.jogos.map((j) => `
+            <li><a href="${site('tabuleiro')}#/jogar/${j.jogo}"><img src="img/tabuleiro/${j.jogo}.svg" alt="" width="56" height="56" loading="lazy">${seguro(j.nome)}</a></li>`).join('')}
+          </ul>
+        </div>`;
+
 const blocos = {
-  JOGOS: dados.jogos.map(cartao('Jogar')).join(''),
+  TABULEIRO_TEXTO: seguro(dados.tabuleiro.texto),
+  TABULEIRO_FEITO: seguro(dados.tabuleiro.feito),
+  TABULEIRO: dados.tabuleiro.grupos.map(grupoDoTabuleiro).join(''),
+  JOGOS: dados.jogos.map(grupoDeJogos).join(''),
   UFPR: dados.ufpr.map(cartao('Abrir')).join(''),
   UFPR_CODIGO: dados.ufprCodigo.map(linha).join(''),
   UNB: dados.unb.map(cartao('Abrir')).join(''),

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Welyngton Dal Prá</title>
-<meta name="description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB, por Welyngton Dal Prá.">
-<meta name="theme-color" content="#c8281c">
+<title>Welyngton Jose Vinicius Dal Pra</title>
+<meta name="description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB, por Welyngton Jose Vinicius Dal Pra.">
+<meta name="theme-color" content="#d8cbf3">
 <link rel="canonical" href="https://welyngton.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Welyngton Dal Prá">
+<meta property="og:title" content="Welyngton Jose Vinicius Dal Pra">
 <meta property="og:description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB.">
 <meta property="og:url" content="https://welyngton.github.io/portfolio/">
 <meta property="og:image" content="https://welyngton.github.io/portfolio/img/social.jpg">
@@ -20,50 +20,112 @@
 <body>
 <a class="pular" href="#jogos">Pular para os jogos</a>
 
-<header class="capa">
-  <nav aria-label="Seções">
-    <a href="#jogos">Jogos</a>
+<header class="topo">
+  <nav aria-label="Menu principal">
+    <details class="menu">
+      <summary>Jogos</summary>
+      <div>
+        <ul>
+          <li><a href="#jogos">Todos os jogos</a></li>
+          <li><a href="#tabuleiro">Tabuleiro</a>
+            <ul>
+              <li><a href="#classicos">Clássicos</a></li>
+              <li><a href="#familia">Em família</a></li>
+              <li><a href="#africanos">Africanos</a></li>
+            </ul>
+          </li>
+          <li><a href="#raciocinio">Raciocínio</a></li>
+          <li><a href="#redes-neurais">Redes neurais</a></li>
+          <li><a href="#luta">Luta</a></li>
+        </ul>
+      </div>
+    </details>
     <a href="#ufpr">UFPR</a>
     <a href="#unb">UnB</a>
     <a href="#pessoais">Pessoais</a>
     <a href="#contato">Contato</a>
   </nav>
-  <div class="apresentacao">
-    <h1>Welyngton Dal&nbsp;Prá</h1>
-    <p>Faço jogos de navegador e simuladores para aprender computação. Vários nasceram de trabalhos da faculdade que ganharam uma segunda vida na web.</p>
-    <p class="perfis">
-      <a class="botao" href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a>
-      <a class="botao" href="https://www.linkedin.com/in/welyngton">LinkedIn</a>
-      <a class="botao" href="https://github.com/welyngton">GitHub</a>
-    </p>
-  </div>
-  <a class="arena" href="https://welyngton.github.io/sumo/">
-    <img src="img/capa.webp" width="1400" height="920" fetchpriority="high" alt="Dois lutadores de sumô em pixel art se encaram na arena, ao lado do juiz">
-    <span>Jogar Sumo Kiai</span>
-  </a>
 </header>
 
 <main>
+  <div class="capa">
+    <div class="apresentacao">
+      <h1>Welyngton Jose Vinicius Dal&nbsp;Pra</h1>
+      <p>Faço jogos de navegador e simuladores para aprender computação. Vários nasceram de trabalhos da faculdade que ganharam uma segunda vida na web.</p>
+      <p class="perfis">
+        <a class="botao" href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a>
+        <a class="botao" href="https://www.linkedin.com/in/welyngton">LinkedIn</a>
+        <a class="botao" href="https://github.com/welyngton">GitHub</a>
+      </p>
+    </div>
+    <nav class="vitrine" aria-label="Áreas de jogos">
+      <a href="#tabuleiro"><img src="img/tabuleiro.webp" alt="" width="1120" height="700"><b>Tabuleiro</b><span>21 jogos, do xadrez ao Yoté</span></a>
+      <a href="#raciocinio"><img src="img/sudoku.webp" alt="" width="1120" height="700"><b>Raciocínio</b><span>Sudoku, Léxico e Quebra-Cabeça</span></a>
+      <a href="#redes-neurais"><img src="img/truco-de-turing.webp" alt="" width="1120" height="700"><b>Redes neurais</b><span>Truco de Turing e NeuroBot</span></a>
+      <a href="#luta"><img src="img/sumo.webp" alt="" width="1120" height="700"><b>Luta</b><span>Sumo Kiai</span></a>
+    </nav>
+  </div>
+
   <section id="jogos">
     <div class="titulo">
       <h2>Jogos</h2>
       <p>Abrem direto no navegador, sem instalar nada.</p>
     </div>
-    <ul class="grade jogos">
-      <li class="cartao">
+
+    <article id="tabuleiro">
+      <div class="mesa">
         <a class="tela" href="https://welyngton.github.io/tabuleiro/" tabindex="-1" aria-hidden="true"><img src="img/tabuleiro.webp" alt="" width="1120" height="700" loading="lazy"></a>
-        <h3><a href="https://welyngton.github.io/tabuleiro/">Tabuleiro</a></h3>
-        <p>Xadrez, damas, Go, gamão, dominó e dez jogos tradicionais africanos. Dá para enfrentar o computador, dividir o aparelho ou jogar online, com ranking e lições para quem está começando.</p>
-        <p class="feito">Phaser, TypeScript e Firebase</p>
-        <p class="acoes"><a class="botao" href="https://welyngton.github.io/tabuleiro/" aria-label="Jogar Tabuleiro">Jogar</a><a href="https://github.com/welyngton/tabuleiro" aria-label="Código de Tabuleiro">Código</a></p>
-      </li>
-      <li class="cartao">
-        <a class="tela" href="https://welyngton.github.io/sumo/" tabindex="-1" aria-hidden="true"><img src="img/sumo.webp" alt="" width="1120" height="700" loading="lazy"></a>
-        <h3><a href="https://welyngton.github.io/sumo/">Sumo Kiai</a></h3>
-        <p>Luta de sumô em pixel art, no espírito dos fliperamas. Vença cinco lutas até o yokozuna, desafie alguém no mesmo teclado ou treine no dojo. Toda a arte e o som são gerados por código.</p>
-        <p class="feito">Phaser e JavaScript</p>
-        <p class="acoes"><a class="botao" href="https://welyngton.github.io/sumo/" aria-label="Jogar Sumo Kiai">Jogar</a><a href="https://github.com/welyngton/sumo" aria-label="Código de Sumo Kiai">Código</a></p>
-      </li>
+        <div>
+          <h3>Tabuleiro</h3>
+          <p>21 jogos de tabuleiro num só lugar. Enfrente o computador, divida o aparelho com alguém ou jogue online, com ranking, conquistas e lições para quem está começando.</p>
+          <p class="feito">Phaser, TypeScript e Firebase</p>
+          <p class="acoes"><a class="botao" href="https://welyngton.github.io/tabuleiro/" aria-label="Abrir Tabuleiro">Abrir</a><a href="https://github.com/welyngton/tabuleiro" aria-label="Código de Tabuleiro">Código</a></p>
+        </div>
+      </div>
+      <div class="colecoes">
+        <div id="classicos">
+          <h4>Clássicos de estratégia</h4>
+          <ul class="pecas">
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/chess"><img src="img/tabuleiro/chess.svg" alt="" width="56" height="56" loading="lazy">Xadrez</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/checkers"><img src="img/tabuleiro/checkers.svg" alt="" width="56" height="56" loading="lazy">Damas</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/go"><img src="img/tabuleiro/go.svg" alt="" width="56" height="56" loading="lazy">Go</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/xiangqi"><img src="img/tabuleiro/xiangqi.svg" alt="" width="56" height="56" loading="lazy">Xadrez Chinês</a></li>
+          </ul>
+        </div>
+        <div id="familia">
+          <h4>Para jogar em família</h4>
+          <ul class="pecas">
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/ludo"><img src="img/tabuleiro/ludo.svg" alt="" width="56" height="56" loading="lazy">Ludo</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/backgammon"><img src="img/tabuleiro/backgammon.svg" alt="" width="56" height="56" loading="lazy">Gamão</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/domino"><img src="img/tabuleiro/domino.svg" alt="" width="56" height="56" loading="lazy">Dominó</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/morris"><img src="img/tabuleiro/morris.svg" alt="" width="56" height="56" loading="lazy">Trilha</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/tictactoe"><img src="img/tabuleiro/tictactoe.svg" alt="" width="56" height="56" loading="lazy">Jogo da Velha</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/battleship"><img src="img/tabuleiro/battleship.svg" alt="" width="56" height="56" loading="lazy">Batalha Naval</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/peg"><img src="img/tabuleiro/peg.svg" alt="" width="56" height="56" loading="lazy">Resta Um</a></li>
+          </ul>
+        </div>
+        <div id="africanos">
+          <h4>Jogos africanos</h4>
+          <ul class="pecas">
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/bobail"><img src="img/tabuleiro/bobail.svg" alt="" width="56" height="56" loading="lazy">Bobail</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/queah"><img src="img/tabuleiro/queah.svg" alt="" width="56" height="56" loading="lazy">Queah</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/dara"><img src="img/tabuleiro/dara.svg" alt="" width="56" height="56" loading="lazy">Dara</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/seega"><img src="img/tabuleiro/seega.svg" alt="" width="56" height="56" loading="lazy">Seega</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/kharbaga"><img src="img/tabuleiro/kharbaga.svg" alt="" width="56" height="56" loading="lazy">Kharbaga</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/shisima"><img src="img/tabuleiro/shisima.svg" alt="" width="56" height="56" loading="lazy">Shisima</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/yematatu"><img src="img/tabuleiro/yematatu.svg" alt="" width="56" height="56" loading="lazy">Yematatu</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/morabaraba"><img src="img/tabuleiro/morabaraba.svg" alt="" width="56" height="56" loading="lazy">Morabaraba</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/gulugufe"><img src="img/tabuleiro/gulugufe.svg" alt="" width="56" height="56" loading="lazy">Gulugufe</a></li>
+            <li><a href="https://welyngton.github.io/tabuleiro/#/jogar/yote"><img src="img/tabuleiro/yote.svg" alt="" width="56" height="56" loading="lazy">Yoté</a></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <div class="grupos">
+      <div class="grupo" id="raciocinio" style="--colunas:3">
+        <h3 class="sub">Raciocínio</h3>
+        <ul class="grade">
       <li class="cartao">
         <a class="tela" href="https://welyngton.github.io/sudoku/" tabindex="-1" aria-hidden="true"><img src="img/sudoku.webp" alt="" width="1120" height="700" loading="lazy"></a>
         <h3><a href="https://welyngton.github.io/sudoku/">Sudoku</a></h3>
@@ -85,6 +147,11 @@
         <p class="feito">JavaScript</p>
         <p class="acoes"><a class="botao" href="https://welyngton.github.io/quebra-cabeca/" aria-label="Jogar Quebra-Cabeça">Jogar</a><a href="https://github.com/welyngton/quebra-cabeca" aria-label="Código de Quebra-Cabeça">Código</a></p>
       </li>
+        </ul>
+      </div>
+      <div class="grupo" id="redes-neurais" style="--colunas:2">
+        <h3 class="sub">Redes neurais</h3>
+        <ul class="grade">
       <li class="cartao">
         <a class="tela" href="https://welyngton.github.io/truco-de-turing/" tabindex="-1" aria-hidden="true"><img src="img/truco-de-turing.webp" alt="" width="1120" height="700" loading="lazy"></a>
         <h3><a href="https://welyngton.github.io/truco-de-turing/">Truco de Turing</a> <span class="selo">UnB</span></h3>
@@ -99,7 +166,21 @@
         <p class="feito">Phaser, TypeScript e Firebase<br>Jogo idealizado e criado por Alexsander D. Cruz</p>
         <p class="acoes"><a class="botao" href="https://welyngton.github.io/neuro-fork/" aria-label="Jogar NeuroBot">Jogar</a><a href="https://github.com/welyngton/neuro-fork" aria-label="Código de NeuroBot">Código</a></p>
       </li>
-    </ul>
+        </ul>
+      </div>
+      <div class="grupo" id="luta" style="--colunas:1">
+        <h3 class="sub">Luta</h3>
+        <ul class="grade">
+      <li class="cartao">
+        <a class="tela" href="https://welyngton.github.io/sumo/" tabindex="-1" aria-hidden="true"><img src="img/sumo.webp" alt="" width="1120" height="700" loading="lazy"></a>
+        <h3><a href="https://welyngton.github.io/sumo/">Sumo Kiai</a></h3>
+        <p>Luta de sumô em pixel art, no espírito dos fliperamas. Vença cinco lutas até o yokozuna, desafie alguém no mesmo teclado ou treine no dojo. Toda a arte e o som são gerados por código.</p>
+        <p class="feito">Phaser e JavaScript</p>
+        <p class="acoes"><a class="botao" href="https://welyngton.github.io/sumo/" aria-label="Jogar Sumo Kiai">Jogar</a><a href="https://github.com/welyngton/sumo" aria-label="Código de Sumo Kiai">Código</a></p>
+      </li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <section id="ufpr">
@@ -165,6 +246,8 @@
       <li><h3><a href="https://github.com/welyngton/urnaEletronica">Urna Eletrônica</a></h3><p>A primeira versão do simulador de votação.</p><span>PHP</span></li>
       <li><h3><a href="https://github.com/welyngton/CRM-Livre">CRM Livre</a></h3><p>Modelo de ferramenta livre de relacionamento com clientes.</p><span>Java</span></li>
       <li><h3><a href="https://github.com/welyngton/estoqueitor">Estoqueitor</a></h3><p>Controle de estoque e vendas para o terminal. Com Rafael Rotelok.</p><span>C</span></li>
+      <li><h3><a href="https://github.com/welyngton/mosaico">Mosaico</a></h3><p>Insere, move e remove imagens de um mosaico.</p><span>C</span></li>
+      <li><h3><a href="https://github.com/welyngton/Exercicios-Linguagem-C">Exercícios em C</a></h3><p>Pequenos algoritmos com vetores, strings e séries.</p><span>C</span></li>
     </ul>
   </section>
 
@@ -265,8 +348,6 @@
     </ul>
     <h3 class="sub">Só o código</h3>
     <ul class="lista">
-      <li><h3><a href="https://github.com/welyngton/mosaico">Mosaico</a></h3><p>Insere, move e remove imagens de um mosaico.</p><span>C</span></li>
-      <li><h3><a href="https://github.com/welyngton/Exercicios-Linguagem-C">Exercícios em C</a></h3><p>Pequenos algoritmos com vetores, strings e séries.</p><span>C</span></li>
       <li><h3><a href="https://github.com/welyngton/bff-frontend">bff-frontend</a></h3><p>Tela de funcionários para testar o padrão backend for frontend.</p><span>Angular</span></li>
       <li><h3><a href="https://github.com/welyngton/pythonFlaskeAPI">pythonFlaskeAPI</a></h3><p>A API que alimenta o bff-frontend. Com Phillipy Ferreira.</p><span>Python</span></li>
       <li><h3><a href="https://github.com/welyngton/reusable-confirmation-dialog-angular-material-tdelxu">Diálogo de confirmação</a></h3><p>Componente reutilizável com Angular Material.</p><span>Angular</span></li>
@@ -292,6 +373,21 @@
     <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a><span>Formação e produção acadêmica</span></li>
     <li><a href="https://github.com/welyngton">GitHub</a><span>Todos os repositórios públicos</span></li>
   </ul>
+  <nav aria-label="Menu do rodapé">
+    <a href="#jogos">Jogos</a>
+    <a href="#ufpr">UFPR</a>
+    <a href="#unb">UnB</a>
+    <a href="#pessoais">Pessoais</a>
+  </nav>
 </footer>
+<script>
+  const menu = document.querySelector('.menu');
+  document.addEventListener('click', (e) => {
+    if (!menu.contains(e.target) || e.target.closest('.menu a')) menu.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+</script>
 </body>
 </html>

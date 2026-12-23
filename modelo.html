@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Welyngton Dal Prá</title>
-<meta name="description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB, por Welyngton Dal Prá.">
-<meta name="theme-color" content="#c8281c">
+<title>Welyngton Jose Vinicius Dal Pra</title>
+<meta name="description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB, por Welyngton Jose Vinicius Dal Pra.">
+<meta name="theme-color" content="#d8cbf3">
 <link rel="canonical" href="https://welyngton.github.io/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Welyngton Dal Prá">
+<meta property="og:title" content="Welyngton Jose Vinicius Dal Pra">
 <meta property="og:description" content="Jogos de navegador, simuladores didáticos e trabalhos da UFPR e da UnB.">
 <meta property="og:url" content="https://welyngton.github.io/portfolio/">
 <meta property="og:image" content="https://welyngton.github.io/portfolio/img/social.jpg">
@@ -20,37 +20,74 @@
 <body>
 <a class="pular" href="#jogos">Pular para os jogos</a>
 
-<header class="capa">
-  <nav aria-label="Seções">
-    <a href="#jogos">Jogos</a>
+<header class="topo">
+  <nav aria-label="Menu principal">
+    <details class="menu">
+      <summary>Jogos</summary>
+      <div>
+        <ul>
+          <li><a href="#jogos">Todos os jogos</a></li>
+          <li><a href="#tabuleiro">Tabuleiro</a>
+            <ul>
+              <li><a href="#classicos">Clássicos</a></li>
+              <li><a href="#familia">Em família</a></li>
+              <li><a href="#africanos">Africanos</a></li>
+            </ul>
+          </li>
+          <li><a href="#raciocinio">Raciocínio</a></li>
+          <li><a href="#redes-neurais">Redes neurais</a></li>
+          <li><a href="#luta">Luta</a></li>
+        </ul>
+      </div>
+    </details>
     <a href="#ufpr">UFPR</a>
     <a href="#unb">UnB</a>
     <a href="#pessoais">Pessoais</a>
     <a href="#contato">Contato</a>
   </nav>
-  <div class="apresentacao">
-    <h1>Welyngton Dal&nbsp;Prá</h1>
-    <p>Faço jogos de navegador e simuladores para aprender computação. Vários nasceram de trabalhos da faculdade que ganharam uma segunda vida na web.</p>
-    <p class="perfis">
-      <a class="botao" href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a>
-      <a class="botao" href="https://www.linkedin.com/in/welyngton">LinkedIn</a>
-      <a class="botao" href="https://github.com/welyngton">GitHub</a>
-    </p>
-  </div>
-  <a class="arena" href="https://welyngton.github.io/sumo/">
-    <img src="img/capa.webp" width="1400" height="920" fetchpriority="high" alt="Dois lutadores de sumô em pixel art se encaram na arena, ao lado do juiz">
-    <span>Jogar Sumo Kiai</span>
-  </a>
 </header>
 
 <main>
+  <div class="capa">
+    <div class="apresentacao">
+      <h1>Welyngton Jose Vinicius Dal&nbsp;Pra</h1>
+      <p>Faço jogos de navegador e simuladores para aprender computação. Vários nasceram de trabalhos da faculdade que ganharam uma segunda vida na web.</p>
+      <p class="perfis">
+        <a class="botao" href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a>
+        <a class="botao" href="https://www.linkedin.com/in/welyngton">LinkedIn</a>
+        <a class="botao" href="https://github.com/welyngton">GitHub</a>
+      </p>
+    </div>
+    <nav class="vitrine" aria-label="Áreas de jogos">
+      <a href="#tabuleiro"><img src="img/tabuleiro.webp" alt="" width="1120" height="700"><b>Tabuleiro</b><span>21 jogos, do xadrez ao Yoté</span></a>
+      <a href="#raciocinio"><img src="img/sudoku.webp" alt="" width="1120" height="700"><b>Raciocínio</b><span>Sudoku, Léxico e Quebra-Cabeça</span></a>
+      <a href="#redes-neurais"><img src="img/truco-de-turing.webp" alt="" width="1120" height="700"><b>Redes neurais</b><span>Truco de Turing e NeuroBot</span></a>
+      <a href="#luta"><img src="img/sumo.webp" alt="" width="1120" height="700"><b>Luta</b><span>Sumo Kiai</span></a>
+    </nav>
+  </div>
+
   <section id="jogos">
     <div class="titulo">
       <h2>Jogos</h2>
       <p>Abrem direto no navegador, sem instalar nada.</p>
     </div>
-    <ul class="grade jogos"><!-- JOGOS -->
-    </ul>
+
+    <article id="tabuleiro">
+      <div class="mesa">
+        <a class="tela" href="https://welyngton.github.io/tabuleiro/" tabindex="-1" aria-hidden="true"><img src="img/tabuleiro.webp" alt="" width="1120" height="700" loading="lazy"></a>
+        <div>
+          <h3>Tabuleiro</h3>
+          <p><!-- TABULEIRO_TEXTO --></p>
+          <p class="feito"><!-- TABULEIRO_FEITO --></p>
+          <p class="acoes"><a class="botao" href="https://welyngton.github.io/tabuleiro/" aria-label="Abrir Tabuleiro">Abrir</a><a href="https://github.com/welyngton/tabuleiro" aria-label="Código de Tabuleiro">Código</a></p>
+        </div>
+      </div>
+      <div class="colecoes"><!-- TABULEIRO -->
+      </div>
+    </article>
+
+    <div class="grupos"><!-- JOGOS -->
+    </div>
   </section>
 
   <section id="ufpr">
@@ -111,6 +148,21 @@
     <li><a href="https://busca-cv-lattes.cnpq.br/curriculo/6193614977380754">Currículo Lattes</a><span>Formação e produção acadêmica</span></li>
     <li><a href="https://github.com/welyngton">GitHub</a><span>Todos os repositórios públicos</span></li>
   </ul>
+  <nav aria-label="Menu do rodapé">
+    <a href="#jogos">Jogos</a>
+    <a href="#ufpr">UFPR</a>
+    <a href="#unb">UnB</a>
+    <a href="#pessoais">Pessoais</a>
+  </nav>
 </footer>
+<script>
+  const menu = document.querySelector('.menu');
+  document.addEventListener('click', (e) => {
+    if (!menu.contains(e.target) || e.target.closest('.menu a')) menu.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
+</script>
 </body>
 </html>
