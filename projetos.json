@@ -111,9 +111,39 @@
   },
   "jogos": [
     {
+      "id": "acao",
+      "nome": "Ação",
+      "jogos": [
+        {
+          "repo": "doom-runner",
+          "nome": "Doom Runner",
+          "texto": "Corra por corredores com cara de FPS dos anos 90: pule, abaixe, vire na hora certa e atire no que aparecer. São dez fases, com chefes em quatro delas.",
+          "feito": "Phaser e TypeScript"
+        },
+        {
+          "repo": "sewing.io",
+          "nome": "Sewing.io",
+          "texto": "Máquinas de costura, teares e agulhas disputam o tecido de um bastidor gigante. Costure para fechar áreas e corte a linha dos rivais.",
+          "feito": "Phaser e TypeScript"
+        },
+        {
+          "repo": "sumo",
+          "nome": "Sumo Kiai",
+          "texto": "Luta de sumô em pixel art, no espírito dos fliperamas. Vença cinco lutas até o yokozuna, desafie alguém no mesmo teclado ou treine no dojo. Toda a arte e o som são gerados por código.",
+          "feito": "Phaser e JavaScript"
+        }
+      ]
+    },
+    {
       "id": "raciocinio",
       "nome": "Raciocínio",
       "jogos": [
+        {
+          "repo": "cruzadinha",
+          "nome": "Cruzadinha",
+          "texto": "Dez páginas de palavras cruzadas diretas, de nível fácil, com temas que vão de história a cultura pop.",
+          "feito": "JavaScript"
+        },
         {
           "repo": "sudoku",
           "nome": "Sudoku",
@@ -130,6 +160,24 @@
           "repo": "quebra-cabeca",
           "nome": "Quebra-Cabeça",
           "texto": "Monte obras famosas ou uma foto sua, de 9 até 1000 peças, com baldes para separar as peças por cor ou borda.",
+          "feito": "JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "retro",
+      "nome": "Retrô",
+      "jogos": [
+        {
+          "repo": "tetris",
+          "nome": "Tetris",
+          "texto": "As sete peças em pixel art, com cenários que mudam conforme o nível sobe. Funciona por toque e por teclado.",
+          "feito": "Phaser e TypeScript"
+        },
+        {
+          "repo": "cobrinha",
+          "nome": "Cobrinha",
+          "texto": "O jogo dos celulares antigos, com cinco campos e nove níveis. Dá para instalar e jogar sem internet.",
           "feito": "JavaScript"
         }
       ]
@@ -153,18 +201,6 @@
           "texto": "Desenhe o cérebro de um robô, treine a rede e veja como ele se sai, do brinquedo de encaixar até o Teste de Turing. Reescrita em Phaser do jogo original.",
           "feito": "Phaser, TypeScript e Firebase",
           "credito": "Jogo idealizado e criado por Alexsander D. Cruz"
-        }
-      ]
-    },
-    {
-      "id": "luta",
-      "nome": "Luta",
-      "jogos": [
-        {
-          "repo": "sumo",
-          "nome": "Sumo Kiai",
-          "texto": "Luta de sumô em pixel art, no espírito dos fliperamas. Vença cinco lutas até o yokozuna, desafie alguém no mesmo teclado ou treine no dojo. Toda a arte e o som são gerados por código.",
-          "feito": "Phaser e JavaScript"
         }
       ]
     }
@@ -389,7 +425,8 @@
     "github-slideshow-1"
   ],
   "vazios": [
-    "cobrinha",
+    "cubo",
+    "podrao",
     "dora-adventure",
     "porquinho",
     "CasaDePapel",
