@@ -24,7 +24,7 @@ const linha = (p) => `
 const nome = (repo) => `<li><a href="${codigo(repo)}">${seguro(repo)}</a></li>`;
 
 const grupoDeJogos = (g) => `
-      <div class="grupo" id="${g.id}" style="--colunas:${g.jogos.length}">
+      <div class="grupo" id="${g.id}" style="--colunas:${g.jogos.length};--largura:${g.jogos.length < 3 ? 2 : 4}">
         <h3 class="sub">${seguro(g.nome)}</h3>
         <ul class="grade">${g.jogos.map(cartao('Jogar')).join('')}
         </ul>
